@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://texasholdpoker.info/sitemap.xml
